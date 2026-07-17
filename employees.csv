@@ -1,0 +1,16 @@
+EmployeeID,Name,Department,Age,Experience,Salary,Performance
+101,Alice,IT,25,2,50000,88
+102,Bob,HR,30,5,65000,91
+103,Charlie,Finance,28,4,72000,85
+104,David,IT,32,7,85000,95
+105,Eva,Marketing,27,3,55000,82
+106,Frank,Finance,35,10,98000,97
+107,Grace,HR,29,4,68000,89
+108,Henry,Marketing,31,6,74000,87
+109,Ivy,IT,26,2,52000,84
+110,Jack,Finance,38,12,110000,99
+111,Kate,HR,33,8,79000,90
+112,Liam,Marketing,24,1,45000,80
+113,Mia,IT,29,5,70000,93
+114,Noah,Finance,36,11,102000,96
+115,Olivia,Marketing,28,4,61000,88
